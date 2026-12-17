@@ -1,5 +1,7 @@
 # ms-rutaexpress-notify
 
+> Proyecto RutaExpress. Repositorio principal: [Cloud-Native-1](https://github.com/E1egant/Cloud-Native-1).
+
 Consumidor RabbitMQ: un listener por dominio (email, bodega, etiqueta) con ACK manual, reintentos y DLQ; registra lo procesado.
 
 Spring Boot 3.3.5, Java 17+, Maven (`./mvnw`). Puerto local: **8083**. Responsable: Diego / Claude (código inicial: opencode).
